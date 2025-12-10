@@ -1,0 +1,29 @@
+# Start game
+startGame
+
+# Pick up materials
+farmwood
+farmbrick
+farmmetal
+
+# Build structures
+build $15,$0   # wood wall
+build $16,$1   # brick stair
+build $17,$2   
+
+# Open chest
+OpenChest
+
+# Shoot enemy with 20 damage
+shoot 99
+
+# Use Launchpad
+Launchpad $t1
+
+# Land at first POI
+land 0
+
+
+
+
+

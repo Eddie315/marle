@@ -1,0 +1,48 @@
+startGame
+
+#wailing woods 
+land 4
+
+# Farm a bunch of materials
+farmwood
+farmbrick
+farmmetal
+
+farmwood
+farmbrick
+farmmetal
+
+farmwood
+farmbrick
+farmmetal
+
+farmwood
+farmbrick
+farmmetal
+
+farmwood
+farmbrick
+farmmetal
+
+# Build a basic porta-fort: wall, stair, floor, cone
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $15,$2    # metalwall
+build $16,$1    # Brick stair
+build $16,$1    # Brick stair
+build $16,$1    # Brick stair
+build $16,$1    # Brick stair
+build $15,$3    # Wood cone
+
+emote
+
+
+
+
+
+

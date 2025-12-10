@@ -1,0 +1,23 @@
+#startt
+startGame
+#land Anrachy Achres 
+land 2
+# Loot a chest
+OpenChest
+# Farm materials
+farmwood
+farmbrick
+farmmetal
+# Build a box and a ramp
+build $15,$0   
+build $15,$0  
+build $15,$0  
+build $16,$0   
+build $17 $1
+
+# Shoot a player for 200
+shoot 150
+# Do a random emote fromn wheel 
+emote
+# Save your inventory for next time (sw) 
+SaveInv $t1, -100($t2)

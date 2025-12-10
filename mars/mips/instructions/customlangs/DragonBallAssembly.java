@@ -145,3 +145,5 @@ public class DragonBallAssembly extends CustomAssembly{
                }));
     }
 }
+
+ins

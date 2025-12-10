@@ -1,0 +1,10 @@
+# Do a bunch of emotes for fun
+startGame
+land 0          # Pleasant Park
+LootLama 
+emote
+emote
+emote
+emote
+SaveInv $t1,-100($t2)
+

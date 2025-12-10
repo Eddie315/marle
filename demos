@@ -1,0 +1,9 @@
+# --- LOOT DEMO ---
+startGame
+land
+
+OpenChest
+emote
+LootLama
+
+# no print, because li/syscall are not allowed
